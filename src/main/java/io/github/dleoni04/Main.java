@@ -101,14 +101,8 @@ public class Main {
                 case "4":
                     System.out.println("Inserisci la matricola del treno che vuoi cercare: ");
                     String matricolaDaCercare = scan.nextLine();
-
-                    try {
-                        GestioneDeposito.rimuoviTreno(deposito, matricolaDaCercare);
-                    } catch (IOException e) {
-                        // TODO Auto-generated catch block
-                        e.printStackTrace();
-                    }
-
+                    GestioneDeposito.cercaTreno(deposito, matricolaDaCercare);
+                    break;
                 case "5":
                     log.info("\n[i] Sto chiudendo il programma, ciao ciao!");
                     continua = false;

@@ -1,0 +1,11 @@
+{
+  "nome_deposito" : "tre tre giù giuù",
+  "indirizzo_deposito" : "viale della boh numero boh",
+  "treni_in_deposito" : {
+    "MA666-665" : {
+      "modello_treno" : "MA300",
+      "matricola_treno" : "MA666-665",
+      "anno_costruzione_treno" : 2000
+    }
+  }
+}
